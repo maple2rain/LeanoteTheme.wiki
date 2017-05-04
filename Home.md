@@ -1,4 +1,4 @@
-> Blockquote from [Leanote](https://github.com/leanote/leanote/wiki)
+> Blockquote from [Leanote](https://github.com/leanote/leanote/wiki/leanote-blog-theme-api)
 
 [English](https://github.com/leanote/leanote/wiki/leanote-blog-theme-api_en)
 
